@@ -1,0 +1,69 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<style>
+  @font-face { font-family: Caveat; font-weight: 700; src: url(node_modules/@fontsource/caveat/files/caveat-latin-700-normal.woff2); }
+  html, body { margin: 0; width: 1920px; height: 1080px; overflow: hidden; background: #8f7b5d; }
+  #scene { position: absolute; inset: 0; transform-origin: 50% 50%;
+    background: radial-gradient(ellipse at 45% 35%, #d9c9ad 0%, #b9a483 55%, #7d6a50 100%); }
+  #scene::after { content: ''; position: absolute; inset: 0; opacity: .18;
+    background-image: repeating-linear-gradient(90deg, rgba(0,0,0,.07) 0 2px, transparent 2px 7px), repeating-linear-gradient(0deg, rgba(255,255,255,.05) 0 1px, transparent 1px 5px); }
+  #sheet { position: absolute; left: 470px; top: 90px; width: 980px; height: 900px; background: #fbf8f1; border-radius: 6px;
+    transform: rotate(-1.6deg); box-shadow: 0 30px 60px rgba(40,25,10,.45), 0 6px 14px rgba(40,25,10,.3); font-family: Inter, sans-serif; z-index: 1; }
+  .ring { position: absolute; top: -26px; width: 22px; height: 56px; border-radius: 11px; background: linear-gradient(90deg,#6f6f6f,#e5e5e5 45%,#7a7a7a); box-shadow: 0 3px 4px rgba(0,0,0,.35); }
+  #head { height: 190px; background: #c8322b; border-radius: 6px 6px 0 0; color: #fbf8f1; display: flex; align-items: center; justify-content: space-between; padding: 0 60px; }
+  #head .m { font: 900 92px Inter; letter-spacing: .02em; } #head .y { font: 300 80px Inter; opacity: .9; }
+  #dow, #grid { display: grid; grid-template-columns: repeat(7, 1fr); padding: 0 40px; }
+  #dow div { text-align: center; font: 700 26px Inter; color: #8a7f72; letter-spacing: .12em; padding: 22px 0 10px; }
+  #grid div { height: 118px; border-top: 2px solid #e6dfd2; font: 600 46px Inter; color: #2c2622; padding: 12px 0 0 16px; position: relative; }
+  #grid div.sun { color: #c8322b; }
+  svg { position: absolute; inset: 0; overflow: visible; pointer-events: none; }
+  .note { position: absolute; font: 700 64px Caveat; color: #c8322b; white-space: nowrap; transform: rotate(-6deg); }
+</style></head>
+<body>
+<div id="scene">
+  <div id="sheet">
+    <div class="ring" style="left:180px"></div><div class="ring" style="left:778px"></div>
+    <div id="head"><span class="m">DECEMBER</span><span class="y">2026</span></div>
+    <div id="dow"><div>SUN</div><div>MON</div><div>TUE</div><div>WED</div><div>THU</div><div>FRI</div><div>SAT</div></div>
+    <div id="grid"></div>
+    <svg id="ink" width="980" height="900"></svg>
+    <div class="note" id="note"></div>
+  </div>
+</div>
+<script>
+  const mode = new URLSearchParams(location.search).get('v') || 'a';
+  const grid = document.getElementById('grid');
+  const first = new Date(2026, 11, 1).getDay();  // Tuesday = 2
+  for (let i = 0; i < first; i++) grid.appendChild(document.createElement('div'));
+  for (let d = 1; d <= 31; d++) { const c = document.createElement('div'); c.innerHTML = '<span>' + d + '</span>'; c.id = 'd' + d; if ((first + d - 1) % 7 === 0) c.className = 'sun'; grid.appendChild(c); }
+  const target = mode === 'a' ? 7 : 31;
+  const sheet = document.getElementById('sheet'), ink = document.getElementById('ink'), note = document.getElementById('note');
+  const cell = document.getElementById('d' + target);
+  const sp = cell.firstChild; const cx = cell.offsetLeft + sp.offsetLeft + sp.offsetWidth / 2 - 18, cy = cell.offsetTop + sp.offsetTop + sp.offsetHeight / 2 - 22;
+  // hand-drawn loop around the number (slightly more than one turn)
+  const pts = []; for (let i = 0; i <= 120; i++) { const a = -2.2 + i / 120 * Math.PI * 2.25; const r = 1 + 0.07 * Math.sin(i / 9);
+    pts.push([cx + 18 + Math.cos(a) * 70 * r, cy + 22 + Math.sin(a) * 50 * r]); }
+  const path = document.createElementNS('http://www.w3.org/2000/svg', 'path');
+  path.setAttribute('d', 'M' + pts.map(p => p.map(v => v.toFixed(1)).join(' ')).join(' L'));
+  path.setAttribute('fill', 'none'); path.setAttribute('stroke', '#c8322b'); path.setAttribute('stroke-width', '9');
+  path.setAttribute('stroke-linecap', 'round'); path.setAttribute('stroke-linejoin', 'round'); path.style.opacity = .92;
+  ink.appendChild(path);
+  const len = path.getTotalLength(); path.style.strokeDasharray = len;
+  note.textContent = mode === 'a' ? 'Enrollment ends!' : '?';
+  if (mode === 'a') { note.style.left = (cx + 110) + 'px'; note.style.top = (cy - 92) + 'px'; }
+  else { note.style.left = (cx + 70) + 'px'; note.style.top = (cy - 110) + 'px'; note.style.fontSize = '120px'; }
+  const scene = document.getElementById('scene');
+  const clamp = (x) => Math.max(0, Math.min(1, x)), ease = x => x < .5 ? 2 * x * x : 1 - Math.pow(-2 * x + 2, 2) / 2;
+  // zoom focus point in page coordinates
+  const fx = 470 + cx + 18, fy = 90 + cy + 22;
+  window.renderAt = (t) => {
+    const k = ease(clamp(t / 7));
+    const s = 1 + 0.32 * k;
+    scene.style.transformOrigin = `${fx}px ${fy}px`;
+    scene.style.transform = `scale(${s}) translate(${(960 - fx) * 0.35 * k}px, ${(540 - fy) * 0.35 * k}px)`;
+    path.style.strokeDashoffset = len * (1 - ease(clamp((t - 1.2) / 1.1)));
+    note.style.opacity = clamp((t - 2.4) / 0.4);
+  };
+  document.fonts.ready.then(() => { window.renderAt(0); window.ready = true; });
+</script>
+</body></html>

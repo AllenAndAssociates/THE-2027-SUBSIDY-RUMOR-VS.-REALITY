@@ -19,6 +19,10 @@ def run(cmd):
         sys.exit(r.stderr[-2000:])
 
 
+def cpath(bid, pk):
+    return pk if isinstance(pk, str) else f'clips/{bid}_{pk}.mp4'
+
+
 # ---------- timeline ----------
 segs, voice, labels, cards, caps = [], [], [], [], []
 t = 0.0
@@ -26,14 +30,14 @@ segs.append(dict(clip='clips/c1a_3.mp4', off=1.0, dur=INTRO, card=True)); cards.
 for b in S['beats']:
     bid = b['id']
     if bid in S['chapters']:
-        segs.append(dict(clip=f'clips/{bid}_{P[bid][0]}.mp4', off=4.0, dur=CARD, card=True))
+        segs.append(dict(clip=cpath(bid, P[bid][0]), off=4.0, dur=CARD, card=True))
         cards.append((bid, t, t + CARD)); t += CARD
     vd = probe(f'vo/{bid}.mp3')
     D = LEAD + vd + TAIL
     picks = P[bid]
     n = max(1, min(len(picks), math.ceil(D / 5.0)))
     for k in range(n):
-        segs.append(dict(clip=f'clips/{bid}_{picks[k]}.mp4', off=0.6, dur=D / n, card=False))
+        segs.append(dict(clip=cpath(bid, picks[k]), off=0.0 if isinstance(picks[k], str) and picks[k].startswith('gen/') else 0.6, dur=D / n, card=False))
     voice.append((bid, t + LEAD))
     if b.get('lower'):
         labels.append((b['lower'], t + 0.7, t + D - 0.25))
@@ -52,6 +56,8 @@ os.makedirs('parts', exist_ok=True)
 def render(i_seg):
     i, s = i_seg
     out = f'parts/{i:03d}.mp4'
+    if os.environ.get('REUSE_PARTS') and os.path.exists(out):
+        return out
     cd = probe(s['clip'])
     off = min(s['off'], max(0, cd - s['dur'] - 0.05))
     avail = cd - off
@@ -83,7 +89,8 @@ filt.append(''.join(f'[v{i}]' for i in range(nv)) + f'amix=inputs={nv}:normalize
 has_music = os.path.exists('music.mp3') and os.path.getsize('music.mp3') > 100000
 if has_music:
     inputs += ['-i', 'music.mp3']
-    filt.append(f'[{nv}]aresample=48000,atrim=0:{TOTAL:.3f},apad,atrim=0:{TOTAL:.3f},volume=0.33,afade=t=in:d=1.5,afade=t=out:st={TOTAL - 4:.3f}:d=4[mu]')
+    md = probe('music.mp3'); tempo = max(0.5, min(1.0, md / TOTAL))
+    filt.append(f'[{nv}]aresample=48000,atempo={tempo:.4f},atrim=0:{TOTAL:.3f},apad,atrim=0:{TOTAL:.3f},volume=0.33,afade=t=in:d=1.5,afade=t=out:st={TOTAL - 4:.3f}:d=4[mu]')
     filt.append('[mu][sc]sidechaincompress=threshold=0.03:ratio=6:attack=40:release=600[duck]')
     filt.append('[vo][duck]amix=inputs=2:normalize=0[mix]')
 else:
