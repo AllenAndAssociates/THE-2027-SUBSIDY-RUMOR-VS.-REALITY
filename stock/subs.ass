@@ -20,133 +20,133 @@ Dialogue: 0,0:00:00.60,0:00:04.90,Title,,0,0,0,,{\pos(960,500)\fad(500,400)}THE 
 Dialogue: 0,0:00:01.10,0:00:04.90,Title,,0,0,0,,{\pos(960,640)\fad(500,400)\c&H0056C8F2}vs. REALITY
 Dialogue: 0,0:00:05.20,0:00:08.10,Kicker,,0,0,0,,{\pos(960,450)\fad(400,350)}CHAPTER 1
 Dialogue: 0,0:00:05.40,0:00:08.10,Title,,0,0,0,,{\pos(960,560)\fad(400,350)}The Rumor
-Dialogue: 0,0:00:56.07,0:00:58.97,Kicker,,0,0,0,,{\pos(960,450)\fad(400,350)}CHAPTER 2
-Dialogue: 0,0:00:56.27,0:00:58.97,Title,,0,0,0,,{\pos(960,560)\fad(400,350)}The Reality
-Dialogue: 0,0:02:06.51,0:02:09.41,Kicker,,0,0,0,,{\pos(960,450)\fad(400,350)}CHAPTER 3
-Dialogue: 0,0:02:06.71,0:02:09.41,Title,,0,0,0,,{\pos(960,560)\fad(400,350)}The 2027 Price Tag
-Dialogue: 0,0:03:19.32,0:03:22.22,Kicker,,0,0,0,,{\pos(960,450)\fad(400,350)}CHAPTER 4
-Dialogue: 0,0:03:19.52,0:03:22.22,Title,,0,0,0,,{\pos(960,560)\fad(400,350)}Seven Days Left
-Dialogue: 0,0:04:12.76,0:04:21.36,Kicker,,0,0,0,,{\pos(960,260)\fad(500,0)}ALLEN & ASSOCIATES
-Dialogue: 0,0:04:13.06,0:04:21.36,Title,,0,0,0,,{\pos(960,410)\fad(500,0)\fs96}Get the facts.
-Dialogue: 0,0:04:13.36,0:04:21.36,Title,,0,0,0,,{\pos(960,530)\fad(500,0)\fs96\c&H0056C8F2}Decide before December 7.
-Dialogue: 0,0:04:13.76,0:04:21.36,Small,,0,0,0,,{\pos(960,660)\fad(500,0)\fs36}Talk with a licensed agent before open enrollment closes.
-Dialogue: 0,0:04:13.76,0:04:21.36,Small,,0,0,0,,{\pos(960,860)\fad(500,0)\fs24}We do not offer every plan available in your area. Any information we provide is limited to those plans we do offer in your area.\NPlease contact Medicare.gov or 1-800-MEDICARE to get information on all of your options.
-Dialogue: 0,0:04:13.76,0:04:21.36,Small,,0,0,0,,{\pos(960,950)\fad(500,0)\fs20\alpha&H40&}Sources: CMS (Nov 17, 2026 Part B notice; 2027 Part D parameters), KFF, MoneyGeek. Figures as of Nov 30, 2026. Footage: Pexels.
-Dialogue: 1,0:00:08.90,0:00:19.61,Fact,,0,0,0,,{\fad(300,300)\bord18}Medicare Open Enrollment ends December 7, 2026
-Dialogue: 1,0:00:30.92,0:00:38.37,Fact,,0,0,0,,{\fad(300,300)\bord18}The rumor: "Extra Help is ending in 2027"
-Dialogue: 1,0:00:59.77,0:01:11.37,Fact,,0,0,0,,{\fad(300,300)\bord18}FACT: Extra Help (Low-Income Subsidy) continues in 2027
-Dialogue: 1,0:01:12.32,0:01:21.00,Fact,,0,0,0,,{\fad(300,300)\bord18}ENDING Dec 31, 2026: Part D Premium Stabilization Demonstration
-Dialogue: 1,0:01:42.30,0:02:01.37,Fact,,0,0,0,,{\fad(300,300)\bord18}Avg. stand-alone Part D premium, 2027 — CMS projection: ~$36/mo\NKFF estimate: ~$51/mo
-Dialogue: 1,0:02:10.21,0:02:24.45,Fact,,0,0,0,,{\fad(300,300)\bord18}Part B 2027: $209.40/mo (was $202.90)\NDeductible $292
-Dialogue: 1,0:02:25.40,0:02:41.08,Fact,,0,0,0,,{\fad(300,300)\bord18}Part D 2027: Deductible up to $700\NOut-of-pocket cap $2,400
-Dialogue: 1,0:02:42.03,0:02:53.82,Fact,,0,0,0,,{\fad(300,300)\bord18}Major insurers are exiting hundreds of counties in 2027
-Dialogue: 1,0:02:54.77,0:03:08.69,Fact,,0,0,0,,{\fad(300,300)\bord18}Plans offering dental, eyewear, hearing aids & OTC: 59.5% → 52.7%
-Dialogue: 1,0:03:28.91,0:03:35.21,Fact,,0,0,0,,{\fad(300,300)\bord18}Step 1: Read your Annual Notice of Change
-Dialogue: 1,0:03:36.16,0:03:46.22,Fact,,0,0,0,,{\fad(300,300)\bord18}Step 2: Check your drugs\NStep 3: Check your doctors & pharmacy
-Dialogue: 1,0:03:47.17,0:03:59.79,Fact,,0,0,0,,{\fad(300,300)\bord18}Step 4: Compare total cost\NStep 5: Check if you qualify for Extra Help
-Dialogue: 2,0:00:08.46,0:00:09.46,Cap,,0,0,0,,Seven days.
-Dialogue: 2,0:00:09.34,0:00:10.62,Cap,,0,0,0,,That's all you have left.
-Dialogue: 2,0:00:10.50,0:00:13.71,Cap,,0,0,0,,Medicare open enrollment ends December 7th.
-Dialogue: 2,0:00:13.58,0:00:15.16,Cap,,0,0,0,,And whatever you choose,
-Dialogue: 2,0:00:15.05,0:00:16.29,Cap,,0,0,0,,or don't choose,
-Dialogue: 2,0:00:16.26,0:00:18.16,Cap,,0,0,0,,locks in your coverage for all of
-Dialogue: 2,0:00:18.10,0:00:19.39,Cap,,0,0,0,,2027.
-Dialogue: 2,0:00:20.12,0:00:21.29,Cap,,0,0,0,,And this fall,
-Dialogue: 2,0:00:21.18,0:00:23.57,Cap,,0,0,0,,a rumor spread faster than the facts.
-Dialogue: 2,0:00:23.47,0:00:25.43,Cap,,0,0,0,,It showed up in Facebook posts,
-Dialogue: 2,0:00:25.31,0:00:26.62,Cap,,0,0,0,,in text messages,
-Dialogue: 2,0:00:26.50,0:00:28.74,Cap,,0,0,0,,in conversations at church and at the
-Dialogue: 2,0:00:28.63,0:00:29.76,Cap,,0,0,0,,pharmacy counter.
-Dialogue: 2,0:00:30.48,0:00:31.96,Cap,,0,0,0,,The message was simple,
-Dialogue: 2,0:00:31.89,0:00:33.10,Cap,,0,0,0,,and it was scary:
-Dialogue: 2,0:00:32.99,0:00:35.53,Cap,,0,0,0,,the government is ending the subsidy that
-Dialogue: 2,0:00:35.44,0:00:38.17,Cap,,0,0,0,,helps seniors pay for their prescriptions.
-Dialogue: 2,0:00:38.88,0:00:40.25,Cap,,0,0,0,,Some people panicked.
-Dialogue: 2,0:00:40.25,0:00:41.78,Cap,,0,0,0,,Some switched plans.
-Dialogue: 2,0:00:41.67,0:00:43.35,Cap,,0,0,0,,And some did nothing at all,
-Dialogue: 2,0:00:43.22,0:00:45.54,Cap,,0,0,0,,because they weren't sure who to believe.
-Dialogue: 2,0:00:46.26,0:00:47.48,Cap,,0,0,0,,But here's the thing.
-Dialogue: 2,0:00:47.39,0:00:50.50,Cap,,0,0,0,,Something really is ending on December 31st.
-Dialogue: 2,0:00:50.41,0:00:52.12,Cap,,0,0,0,,It's just not what the posts are
-Dialogue: 2,0:00:52.00,0:00:54.45,Cap,,0,0,0,,saying. So let's separate the rumor from
-Dialogue: 2,0:00:54.34,0:00:55.39,Cap,,0,0,0,,the reality.
-Dialogue: 2,0:00:59.33,0:01:00.69,Cap,,0,0,0,,Let's start with the rumor.
-Dialogue: 2,0:01:00.58,0:01:04.29,Cap,,0,0,0,,Extra Help, Medicare's low-income subsidy for prescription
-Dialogue: 2,0:01:04.18,0:01:07.06,Cap,,0,0,0,,drugs, is not ending in 2027.
-Dialogue: 2,0:01:06.93,0:01:08.48,Cap,,0,0,0,,If you qualify today,
-Dialogue: 2,0:01:08.36,0:01:11.14,Cap,,0,0,0,,that help doesn't disappear on January 1st.
-Dialogue: 2,0:01:11.88,0:01:14.07,Cap,,0,0,0,,What is ending is something most people
-Dialogue: 2,0:01:13.96,0:01:15.32,Cap,,0,0,0,,have never heard of:
-Dialogue: 2,0:01:15.26,0:01:17.91,Cap,,0,0,0,,a temporary program called the Part D
-Dialogue: 2,0:01:17.94,0:01:20.77,Cap,,0,0,0,,Premium Stabilization Demonstration.
-Dialogue: 2,0:01:21.51,0:01:23.79,Cap,,0,0,0,,It was designed to soften the blow
-Dialogue: 2,0:01:23.82,0:01:27.53,Cap,,0,0,0,,while Medicare's drug benefit was being redesigned.
-Dialogue: 2,0:01:27.41,0:01:28.64,Cap,,0,0,0,,In plain English,
-Dialogue: 2,0:01:28.52,0:01:31.57,Cap,,0,0,0,,it helped hold down premiums on stand-alone
-Dialogue: 2,0:01:31.46,0:01:33.28,Cap,,0,0,0,,prescription drug plans.
-Dialogue: 2,0:01:34.01,0:01:36.91,Cap,,0,0,0,,That cushion goes away after 2026.
-Dialogue: 2,0:01:36.80,0:01:39.98,Cap,,0,0,0,,So insurers set their 2027 drug plan
-Dialogue: 2,0:01:39.92,0:01:41.13,Cap,,0,0,0,,prices without it.
-Dialogue: 2,0:01:41.86,0:01:43.63,Cap,,0,0,0,,How much will that cost you?
-Dialogue: 2,0:01:43.51,0:01:45.33,Cap,,0,0,0,,It depends who you ask.
-Dialogue: 2,0:01:45.33,0:01:48.77,Cap,,0,0,0,,Government projections put the average stand-alone drug
-Dialogue: 2,0:01:48.68,0:01:52.09,Cap,,0,0,0,,plan premium at about $36 a month,
-Dialogue: 2,0:01:52.03,0:01:53.24,Cap,,0,0,0,,barely changed.
-Dialogue: 2,0:01:53.12,0:01:57.19,Cap,,0,0,0,,An independent analysis from KFF estimates closer
-Dialogue: 2,0:01:57.09,0:02:00.44,Cap,,0,0,0,,to $51, a jump of about 50
-Dialogue: 2,0:02:00.35,0:02:01.15,Cap,,0,0,0,,percent.
-Dialogue: 2,0:02:01.88,0:02:03.36,Cap,,0,0,0,,So the rumor was wrong.
-Dialogue: 2,0:02:03.24,0:02:05.04,Cap,,0,0,0,,But the risk to your wallet is
-Dialogue: 2,0:02:04.95,0:02:05.85,Cap,,0,0,0,,very real.
-Dialogue: 2,0:02:09.77,0:02:12.80,Cap,,0,0,0,,Here's what 2027 actually looks like.
-Dialogue: 2,0:02:12.66,0:02:15.69,Cap,,0,0,0,,The standard Part B premium rises to
-Dialogue: 2,0:02:15.62,0:02:17.88,Cap,,0,0,0,,$209.40 a month,
-Dialogue: 2,0:02:17.85,0:02:20.22,Cap,,0,0,0,,up from $202.90.
-Dialogue: 2,0:02:20.09,0:02:24.23,Cap,,0,0,0,,The Part B deductible goes to $292.
-Dialogue: 2,0:02:24.96,0:02:28.20,Cap,,0,0,0,,For prescriptions, the standard deductible can reach
-Dialogue: 2,0:02:28.07,0:02:31.09,Cap,,0,0,0,,$700. The good news is that your
-Dialogue: 2,0:02:31.00,0:02:34.12,Cap,,0,0,0,,out-of-pocket costs for covered drugs are capped
-Dialogue: 2,0:02:34.01,0:02:37.20,Cap,,0,0,0,,at $2,400 for the year.
-Dialogue: 2,0:02:37.06,0:02:40.13,Cap,,0,0,0,,But remember, your premiums don't count toward
-Dialogue: 2,0:02:40.02,0:02:40.87,Cap,,0,0,0,,that cap.
-Dialogue: 2,0:02:41.59,0:02:43.90,Cap,,0,0,0,,Medicare Advantage is changing too.
-Dialogue: 2,0:02:43.83,0:02:46.11,Cap,,0,0,0,,Several major insurers are pulling out of
-Dialogue: 2,0:02:46.05,0:02:48.56,Cap,,0,0,0,,hundreds of counties for 2027.
-Dialogue: 2,0:02:48.45,0:02:50.07,Cap,,0,0,0,,And in dozens of counties,
-Dialogue: 2,0:02:50.01,0:02:53.59,Cap,,0,0,0,,every standard Medicare Advantage plan is gone.
-Dialogue: 2,0:02:54.33,0:02:56.17,Cap,,0,0,0,,Even where plans remain,
-Dialogue: 2,0:02:56.07,0:02:57.52,Cap,,0,0,0,,the extras are shrinking.
-Dialogue: 2,0:02:57.38,0:02:59.62,Cap,,0,0,0,,The share of plans offering the full
-Dialogue: 2,0:02:59.55,0:03:01.02,Cap,,0,0,0,,package of dental,
-Dialogue: 2,0:03:00.99,0:03:02.87,Cap,,0,0,0,,eyewear, hearing aids,
-Dialogue: 2,0:03:02.74,0:03:05.50,Cap,,0,0,0,,and an over-the-counter allowance dropped from about
-Dialogue: 2,0:03:05.40,0:03:08.46,Cap,,0,0,0,,60 percent to about 53 percent.
-Dialogue: 2,0:03:09.20,0:03:10.87,Cap,,0,0,0,,If you're on autopilot,
-Dialogue: 2,0:03:10.76,0:03:13.67,Cap,,0,0,0,,your plan may have already changed underneath
-Dialogue: 2,0:03:13.58,0:03:15.53,Cap,,0,0,0,,you. And the letter explaining it may
-Dialogue: 2,0:03:15.46,0:03:18.65,Cap,,0,0,0,,be sitting unopened on your kitchen counter.
-Dialogue: 2,0:03:22.58,0:03:23.70,Cap,,0,0,0,,The good news?
-Dialogue: 2,0:03:23.59,0:03:24.99,Cap,,0,0,0,,You still have time.
-Dialogue: 2,0:03:24.92,0:03:27.16,Cap,,0,0,0,,Here's your checklist for the next seven
-Dialogue: 2,0:03:27.06,0:03:27.76,Cap,,0,0,0,,days.
-Dialogue: 2,0:03:28.47,0:03:31.27,Cap,,0,0,0,,First, open your Annual Notice of Change.
-Dialogue: 2,0:03:31.14,0:03:33.67,Cap,,0,0,0,,It spells out exactly what's different in
-Dialogue: 2,0:03:33.57,0:03:34.99,Cap,,0,0,0,,your plan next year.
-Dialogue: 2,0:03:35.72,0:03:38.70,Cap,,0,0,0,,Second, check every prescription you take against
-Dialogue: 2,0:03:38.58,0:03:41.56,Cap,,0,0,0,,your plan's 2027 drug list.
-Dialogue: 2,0:03:41.53,0:03:43.76,Cap,,0,0,0,,Third, make sure your doctors and your
-Dialogue: 2,0:03:43.66,0:03:46.00,Cap,,0,0,0,,pharmacy are still in network.
-Dialogue: 2,0:03:46.73,0:03:48.95,Cap,,0,0,0,,Fourth, compare the total cost,
-Dialogue: 2,0:03:48.88,0:03:50.21,Cap,,0,0,0,,not just the premium.
-Dialogue: 2,0:03:50.11,0:03:51.41,Cap,,0,0,0,,Add up premiums,
-Dialogue: 2,0:03:51.34,0:03:53.41,Cap,,0,0,0,,deductibles, and copays.
-Dialogue: 2,0:03:53.28,0:03:55.68,Cap,,0,0,0,,And fifth, find out if you qualify
-Dialogue: 2,0:03:55.61,0:03:56.70,Cap,,0,0,0,,for Extra Help.
-Dialogue: 2,0:03:56.57,0:03:57.67,Cap,,0,0,0,,It's still here,
-Dialogue: 2,0:03:57.54,0:03:59.57,Cap,,0,0,0,,and it can save you real money.
-Dialogue: 2,0:04:00.30,0:04:03.56,Cap,,0,0,0,,Whatever you decide takes effect January 1st.
-Dialogue: 2,0:04:03.45,0:04:05.24,Cap,,0,0,0,,So don't let a rumor make your
-Dialogue: 2,0:04:05.13,0:04:06.39,Cap,,0,0,0,,decision for you.
-Dialogue: 2,0:04:06.30,0:04:07.35,Cap,,0,0,0,,Get the facts,
-Dialogue: 2,0:04:07.28,0:04:09.50,Cap,,0,0,0,,ask questions, and get help before the
-Dialogue: 2,0:04:09.40,0:04:11.89,Cap,,0,0,0,,window closes on December 7th.
+Dialogue: 0,0:00:58.08,0:01:00.98,Kicker,,0,0,0,,{\pos(960,450)\fad(400,350)}CHAPTER 2
+Dialogue: 0,0:00:58.28,0:01:00.98,Title,,0,0,0,,{\pos(960,560)\fad(400,350)}The Reality
+Dialogue: 0,0:02:06.15,0:02:09.05,Kicker,,0,0,0,,{\pos(960,450)\fad(400,350)}CHAPTER 3
+Dialogue: 0,0:02:06.35,0:02:09.05,Title,,0,0,0,,{\pos(960,560)\fad(400,350)}The 2027 Price Tag
+Dialogue: 0,0:03:15.19,0:03:18.09,Kicker,,0,0,0,,{\pos(960,450)\fad(400,350)}CHAPTER 4
+Dialogue: 0,0:03:15.39,0:03:18.09,Title,,0,0,0,,{\pos(960,560)\fad(400,350)}Seven Days Left
+Dialogue: 0,0:04:07.96,0:04:16.56,Kicker,,0,0,0,,{\pos(960,260)\fad(500,0)}ALLEN & ASSOCIATES
+Dialogue: 0,0:04:08.26,0:04:16.56,Title,,0,0,0,,{\pos(960,410)\fad(500,0)\fs96}Get the facts.
+Dialogue: 0,0:04:08.56,0:04:16.56,Title,,0,0,0,,{\pos(960,530)\fad(500,0)\fs96\c&H0056C8F2}Decide before December 7.
+Dialogue: 0,0:04:08.96,0:04:16.56,Small,,0,0,0,,{\pos(960,660)\fad(500,0)\fs36}Talk with a licensed agent before open enrollment closes.
+Dialogue: 0,0:04:08.96,0:04:16.56,Small,,0,0,0,,{\pos(960,860)\fad(500,0)\fs24}We do not offer every plan available in your area. Any information we provide is limited to those plans we do offer in your area.\NPlease contact Medicare.gov or 1-800-MEDICARE to get information on all of your options.
+Dialogue: 0,0:04:08.96,0:04:16.56,Small,,0,0,0,,{\pos(960,950)\fad(500,0)\fs20\alpha&H40&}Sources: CMS (Nov 17, 2026 Part B notice; 2027 Part D parameters), KFF, MoneyGeek. Figures as of Nov 30, 2026. Footage: Pexels.
+Dialogue: 1,0:00:08.90,0:00:21.18,Fact,,0,0,0,,{\fad(300,300)\bord18}Medicare Open Enrollment ends December 7, 2026
+Dialogue: 1,0:00:33.14,0:00:40.31,Fact,,0,0,0,,{\fad(300,300)\bord18}The rumor: "Extra Help is ending in 2027"
+Dialogue: 1,0:01:01.78,0:01:14.53,Fact,,0,0,0,,{\fad(300,300)\bord18}FACT: Extra Help (Low-Income Subsidy) continues in 2027
+Dialogue: 1,0:01:15.48,0:01:23.84,Fact,,0,0,0,,{\fad(300,300)\bord18}ENDING Dec 31, 2026: Part D Premium Stabilization Demonstration
+Dialogue: 1,0:01:43.79,0:02:00.46,Fact,,0,0,0,,{\fad(300,300)\bord18}Avg. stand-alone Part D premium, 2027 — CMS projection: ~$36/mo\NKFF estimate: ~$51/mo
+Dialogue: 1,0:02:09.85,0:02:24.32,Fact,,0,0,0,,{\fad(300,300)\bord18}Part B 2027: $209.40/mo (was $202.90)\NDeductible $292
+Dialogue: 1,0:02:25.27,0:02:39.33,Fact,,0,0,0,,{\fad(300,300)\bord18}Part D 2027: Deductible up to $700\NOut-of-pocket cap $2,400
+Dialogue: 1,0:02:40.28,0:02:52.04,Fact,,0,0,0,,{\fad(300,300)\bord18}Major insurers are exiting hundreds of counties in 2027
+Dialogue: 1,0:02:52.99,0:03:05.98,Fact,,0,0,0,,{\fad(300,300)\bord18}Plans offering dental, eyewear, hearing aids & OTC: 59.5% → 52.7%
+Dialogue: 1,0:03:24.97,0:03:31.11,Fact,,0,0,0,,{\fad(300,300)\bord18}Step 1: Read your Annual Notice of Change
+Dialogue: 1,0:03:32.06,0:03:41.76,Fact,,0,0,0,,{\fad(300,300)\bord18}Step 2: Check your drugs\NStep 3: Check your doctors & pharmacy
+Dialogue: 1,0:03:42.71,0:03:55.77,Fact,,0,0,0,,{\fad(300,300)\bord18}Step 4: Compare total cost\NStep 5: Check if you qualify for Extra Help
+Dialogue: 2,0:00:08.58,0:00:09.66,Cap,,0,0,0,,Seven days.
+Dialogue: 2,0:00:10.34,0:00:11.78,Cap,,0,0,0,,That's all you have left.
+Dialogue: 2,0:00:12.02,0:00:15.06,Cap,,0,0,0,,Medicare open enrollment ends December 7th.
+Dialogue: 2,0:00:14.94,0:00:16.50,Cap,,0,0,0,,And whatever you choose,
+Dialogue: 2,0:00:16.42,0:00:17.70,Cap,,0,0,0,,or don't choose,
+Dialogue: 2,0:00:17.62,0:00:19.46,Cap,,0,0,0,,locks in your coverage for all of
+Dialogue: 2,0:00:19.38,0:00:20.90,Cap,,0,0,0,,2027.
+Dialogue: 2,0:00:21.76,0:00:22.90,Cap,,0,0,0,,And this fall,
+Dialogue: 2,0:00:22.82,0:00:25.38,Cap,,0,0,0,,a rumor spread faster than the facts.
+Dialogue: 2,0:00:25.30,0:00:27.30,Cap,,0,0,0,,It showed up in Facebook posts,
+Dialogue: 2,0:00:27.22,0:00:28.66,Cap,,0,0,0,,in text messages,
+Dialogue: 2,0:00:28.58,0:00:30.74,Cap,,0,0,0,,in conversations at church and at the
+Dialogue: 2,0:00:30.66,0:00:31.94,Cap,,0,0,0,,pharmacy counter.
+Dialogue: 2,0:00:32.74,0:00:34.27,Cap,,0,0,0,,The message was simple,
+Dialogue: 2,0:00:34.15,0:00:35.47,Cap,,0,0,0,,and it was scary:
+Dialogue: 2,0:00:35.39,0:00:37.55,Cap,,0,0,0,,the government is ending the subsidy that
+Dialogue: 2,0:00:37.47,0:00:40.03,Cap,,0,0,0,,helps seniors pay for their prescriptions.
+Dialogue: 2,0:00:40.88,0:00:42.35,Cap,,0,0,0,,Some people panicked.
+Dialogue: 2,0:00:42.31,0:00:43.79,Cap,,0,0,0,,Some switched plans.
+Dialogue: 2,0:00:43.71,0:00:45.47,Cap,,0,0,0,,And some did nothing at all,
+Dialogue: 2,0:00:45.43,0:00:47.47,Cap,,0,0,0,,because they weren't sure who to believe.
+Dialogue: 2,0:00:48.34,0:00:49.56,Cap,,0,0,0,,But here's the thing.
+Dialogue: 2,0:00:49.64,0:00:52.76,Cap,,0,0,0,,Something really is ending on December 31st.
+Dialogue: 2,0:00:52.64,0:00:54.20,Cap,,0,0,0,,It's just not what the posts are
+Dialogue: 2,0:00:54.08,0:00:56.44,Cap,,0,0,0,,saying. So let's separate the rumor from
+Dialogue: 2,0:00:56.32,0:00:57.48,Cap,,0,0,0,,the reality.
+Dialogue: 2,0:01:01.42,0:01:03.10,Cap,,0,0,0,,Let's start with the rumor.
+Dialogue: 2,0:01:03.02,0:01:06.54,Cap,,0,0,0,,Extra Help, Medicare's low-income subsidy for prescription
+Dialogue: 2,0:01:06.46,0:01:09.58,Cap,,0,0,0,,drugs, is not ending in 2027.
+Dialogue: 2,0:01:09.50,0:01:11.18,Cap,,0,0,0,,If you qualify today,
+Dialogue: 2,0:01:11.10,0:01:14.22,Cap,,0,0,0,,that help doesn't disappear on January 1st.
+Dialogue: 2,0:01:15.14,0:01:17.34,Cap,,0,0,0,,What is ending is something most people
+Dialogue: 2,0:01:17.26,0:01:18.78,Cap,,0,0,0,,have never heard of:
+Dialogue: 2,0:01:18.70,0:01:21.10,Cap,,0,0,0,,a temporary program called the Part D
+Dialogue: 2,0:01:21.18,0:01:23.58,Cap,,0,0,0,,Premium Stabilization Demonstration.
+Dialogue: 2,0:01:24.39,0:01:26.32,Cap,,0,0,0,,It was designed to soften the blow
+Dialogue: 2,0:01:26.28,0:01:29.28,Cap,,0,0,0,,while Medicare's drug benefit was being redesigned.
+Dialogue: 2,0:01:29.20,0:01:30.32,Cap,,0,0,0,,In plain English,
+Dialogue: 2,0:01:30.24,0:01:32.64,Cap,,0,0,0,,it helped hold down premiums on stand-alone
+Dialogue: 2,0:01:32.56,0:01:34.40,Cap,,0,0,0,,prescription drug plans.
+Dialogue: 2,0:01:35.33,0:01:38.49,Cap,,0,0,0,,That cushion goes away after 2026.
+Dialogue: 2,0:01:38.41,0:01:41.29,Cap,,0,0,0,,So insurers set their 2027 drug plan
+Dialogue: 2,0:01:41.33,0:01:42.58,Cap,,0,0,0,,prices without it.
+Dialogue: 2,0:01:43.38,0:01:45.01,Cap,,0,0,0,,How much will that cost you?
+Dialogue: 2,0:01:44.87,0:01:46.58,Cap,,0,0,0,,It depends who you ask.
+Dialogue: 2,0:01:46.62,0:01:49.30,Cap,,0,0,0,,Government projections put the average stand-alone drug
+Dialogue: 2,0:01:49.22,0:01:52.22,Cap,,0,0,0,,plan premium at about $36 a month,
+Dialogue: 2,0:01:52.10,0:01:53.34,Cap,,0,0,0,,barely changed.
+Dialogue: 2,0:01:53.22,0:01:56.66,Cap,,0,0,0,,An independent analysis from KFF estimates closer
+Dialogue: 2,0:01:56.62,0:01:59.38,Cap,,0,0,0,,to $51, a jump of about 50
+Dialogue: 2,0:01:59.30,0:02:00.19,Cap,,0,0,0,,percent.
+Dialogue: 2,0:02:01.00,0:02:02.87,Cap,,0,0,0,,So the rumor was wrong.
+Dialogue: 2,0:02:02.73,0:02:04.52,Cap,,0,0,0,,But the risk to your wallet is
+Dialogue: 2,0:02:04.56,0:02:05.56,Cap,,0,0,0,,very real.
+Dialogue: 2,0:02:09.49,0:02:12.61,Cap,,0,0,0,,Here's what 2027 actually looks like.
+Dialogue: 2,0:02:12.53,0:02:14.85,Cap,,0,0,0,,The standard Part B premium rises to
+Dialogue: 2,0:02:14.77,0:02:17.57,Cap,,0,0,0,,$209.40 a month,
+Dialogue: 2,0:02:17.49,0:02:20.29,Cap,,0,0,0,,up from $202.90.
+Dialogue: 2,0:02:20.17,0:02:24.05,Cap,,0,0,0,,The Part B deductible goes to $292.
+Dialogue: 2,0:02:24.90,0:02:27.56,Cap,,0,0,0,,For prescriptions, the standard deductible can reach
+Dialogue: 2,0:02:27.56,0:02:30.44,Cap,,0,0,0,,$700. The good news is that your
+Dialogue: 2,0:02:30.36,0:02:32.84,Cap,,0,0,0,,out-of-pocket costs for covered drugs are capped
+Dialogue: 2,0:02:32.76,0:02:35.64,Cap,,0,0,0,,at $2,400 for the year.
+Dialogue: 2,0:02:35.52,0:02:38.20,Cap,,0,0,0,,But remember, your premiums don't count toward
+Dialogue: 2,0:02:38.12,0:02:38.92,Cap,,0,0,0,,that cap.
+Dialogue: 2,0:02:39.96,0:02:42.44,Cap,,0,0,0,,Medicare Advantage is changing too.
+Dialogue: 2,0:02:42.44,0:02:44.44,Cap,,0,0,0,,Several major insurers are pulling out of
+Dialogue: 2,0:02:44.36,0:02:46.92,Cap,,0,0,0,,hundreds of counties for 2027.
+Dialogue: 2,0:02:46.80,0:02:48.44,Cap,,0,0,0,,And in dozens of counties,
+Dialogue: 2,0:02:48.36,0:02:51.72,Cap,,0,0,0,,every standard Medicare Advantage plan is gone.
+Dialogue: 2,0:02:52.65,0:02:54.21,Cap,,0,0,0,,Even where plans remain,
+Dialogue: 2,0:02:54.13,0:02:55.89,Cap,,0,0,0,,the extras are shrinking.
+Dialogue: 2,0:02:55.81,0:02:57.57,Cap,,0,0,0,,The share of plans offering the full
+Dialogue: 2,0:02:57.57,0:02:58.93,Cap,,0,0,0,,package of dental,
+Dialogue: 2,0:02:58.85,0:03:00.53,Cap,,0,0,0,,eyewear, hearing aids,
+Dialogue: 2,0:03:00.49,0:03:03.01,Cap,,0,0,0,,and an over-the-counter allowance dropped from about
+Dialogue: 2,0:03:02.93,0:03:05.73,Cap,,0,0,0,,60 percent to about 53 percent.
+Dialogue: 2,0:03:06.52,0:03:08.05,Cap,,0,0,0,,If you're on autopilot,
+Dialogue: 2,0:03:07.97,0:03:10.21,Cap,,0,0,0,,your plan may have already changed underneath
+Dialogue: 2,0:03:10.13,0:03:12.21,Cap,,0,0,0,,you. And the letter explaining it may
+Dialogue: 2,0:03:12.13,0:03:14.61,Cap,,0,0,0,,be sitting unopened on your kitchen counter.
+Dialogue: 2,0:03:18.53,0:03:19.57,Cap,,0,0,0,,The good news?
+Dialogue: 2,0:03:19.57,0:03:21.01,Cap,,0,0,0,,You still have time.
+Dialogue: 2,0:03:21.01,0:03:22.85,Cap,,0,0,0,,Here's your checklist for the next seven
+Dialogue: 2,0:03:22.77,0:03:23.53,Cap,,0,0,0,,days.
+Dialogue: 2,0:03:24.65,0:03:27.34,Cap,,0,0,0,,First, open your Annual Notice of Change.
+Dialogue: 2,0:03:27.22,0:03:29.42,Cap,,0,0,0,,It spells out exactly what's different in
+Dialogue: 2,0:03:29.34,0:03:30.86,Cap,,0,0,0,,your plan next year.
+Dialogue: 2,0:03:31.66,0:03:34.46,Cap,,0,0,0,,Second, check every prescription you take against
+Dialogue: 2,0:03:34.38,0:03:37.02,Cap,,0,0,0,,your plan's 2027 drug list.
+Dialogue: 2,0:03:37.10,0:03:39.42,Cap,,0,0,0,,Third, make sure your doctors and your
+Dialogue: 2,0:03:39.30,0:03:41.50,Cap,,0,0,0,,pharmacy are still in network.
+Dialogue: 2,0:03:42.31,0:03:44.79,Cap,,0,0,0,,Fourth, compare the total cost,
+Dialogue: 2,0:03:44.75,0:03:46.15,Cap,,0,0,0,,not just the premium.
+Dialogue: 2,0:03:46.07,0:03:47.19,Cap,,0,0,0,,Add up premiums,
+Dialogue: 2,0:03:47.15,0:03:49.27,Cap,,0,0,0,,deductibles, and copays.
+Dialogue: 2,0:03:49.23,0:03:51.43,Cap,,0,0,0,,And fifth, find out if you qualify
+Dialogue: 2,0:03:51.35,0:03:52.47,Cap,,0,0,0,,for Extra Help.
+Dialogue: 2,0:03:52.39,0:03:53.53,Cap,,0,0,0,,It's still here,
+Dialogue: 2,0:03:53.40,0:03:55.43,Cap,,0,0,0,,and it can save you real money.
+Dialogue: 2,0:03:56.40,0:03:59.33,Cap,,0,0,0,,Whatever you decide takes effect January 1st.
+Dialogue: 2,0:03:59.25,0:04:00.69,Cap,,0,0,0,,So don't let a rumor make your
+Dialogue: 2,0:04:00.77,0:04:01.94,Cap,,0,0,0,,decision for you.
+Dialogue: 2,0:04:01.83,0:04:02.85,Cap,,0,0,0,,Get the facts,
+Dialogue: 2,0:04:02.77,0:04:05.01,Cap,,0,0,0,,ask questions, and get help before the
+Dialogue: 2,0:04:05.05,0:04:07.17,Cap,,0,0,0,,window closes on December 7th.
