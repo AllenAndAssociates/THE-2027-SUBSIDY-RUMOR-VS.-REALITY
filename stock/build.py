@@ -5,7 +5,7 @@ os.chdir(os.path.dirname(os.path.abspath(__file__)))
 S = json.load(open('script.json'))
 P = json.load(open('picks.json'))
 W, H, FPS = 1920, 1080, 30
-LEAD, TAIL = 0.3, 0.55
+LEAD, TAIL = 0.4, 0.9
 INTRO, CARD, END = 5.0, 3.2, 9.0
 
 
@@ -24,26 +24,32 @@ def cpath(bid, pk):
 
 
 # ---------- timeline ----------
+# Each chapter's narration is one untouched take; pictures are cut to fit the voice, never the other way round.
+CH = json.load(open('vo/chapters.json'))
+BEAT = {b['id']: b for b in S['beats']}
 segs, voice, labels, cards, caps = [], [], [], [], []
 t = 0.0
 segs.append(dict(clip='clips/c1a_3.mp4', off=1.0, dur=INTRO, card=True)); cards.append(('intro', 0, INTRO)); t += INTRO
-for b in S['beats']:
-    bid = b['id']
-    if bid in S['chapters']:
-        segs.append(dict(clip=cpath(bid, P[bid][0]), off=4.0, dur=CARD, card=True))
-        cards.append((bid, t, t + CARD)); t += CARD
-    vd = probe(f'vo/{bid}.mp3')
-    D = LEAD + vd + TAIL
-    picks = P[bid]
-    n = max(1, min(len(picks), math.ceil(D / 5.0)))
-    for k in range(n):
-        segs.append(dict(clip=cpath(bid, picks[k]), off=0.0 if isinstance(picks[k], str) and picks[k].startswith('gen/') else 0.6, dur=D / n, card=False))
-    voice.append((bid, t + LEAD))
-    if b.get('lower'):
-        labels.append((b['lower'], t + 0.7, t + D - 0.25))
-    words = json.load(open(f'vo/{bid}.json'))
-    caps.append((t + LEAD, words))
-    t += D
+for ci in range(len(CH)):
+    ch = CH[f'ch{ci + 1}']; beats = ch['beats']
+    first = beats[0]['id']
+    segs.append(dict(clip=cpath(first, P[first][0]), off=4.0, dur=CARD, card=True))
+    cards.append((first, t, t + CARD)); t += CARD
+    t0 = t + LEAD
+    voice.append((f'vo/ch{ci + 1}.mp3', t0))
+    for k, bt in enumerate(beats):
+        bid = bt['id']
+        s0 = -LEAD if k == 0 else (beats[k - 1]['words'][-1]['end'] + bt['words'][0]['start']) / 2
+        s1 = ch['duration'] + TAIL if k == len(beats) - 1 else (bt['words'][-1]['end'] + beats[k + 1]['words'][0]['start']) / 2
+        D = s1 - s0
+        picks = P[bid]
+        n = max(1, min(len(picks), math.ceil(D / 5.0)))
+        for j in range(n):
+            segs.append(dict(clip=cpath(bid, picks[j]), off=0.0 if isinstance(picks[j], str) and picks[j].startswith('gen/') else 0.6, dur=D / n, card=False))
+        if BEAT[bid].get('lower'):
+            labels.append((BEAT[bid]['lower'], t0 + s0 + 0.5, t0 + s1 - 0.25))
+        caps.append((t0, bt['words']))
+    t = t0 + ch['duration'] + TAIL
 end_clip = f"clips/c4e_{P['c4e'][-1]}.mp4"
 segs.append(dict(clip=end_clip, off=2.0, dur=END, card=True)); cards.append(('end', t, t + END)); t += END
 TOTAL = t
@@ -79,22 +85,26 @@ open('parts/list.txt', 'w').write(''.join(f"file '{os.path.basename(p)}'\n" for 
 run(['ffmpeg', '-y', '-loglevel', 'error', '-f', 'concat', '-safe', '0', '-i', 'parts/list.txt', '-c', 'copy', 'video_raw.mp4'])
 
 # ---------- audio ----------
+# Voice: the four untouched chapter takes, placed on the timeline (no cutting, no re-encoding between lines).
+# Music: a steady low bed under the voice (no pumping), a little fuller on the title/chapter/end cards.
 inputs, filt = [], []
-for i, (bid, st) in enumerate(voice):
-    inputs += ['-i', f'vo/{bid}.mp3']
-    ms = int(st * 1000)
+for i, (f, st) in enumerate(voice):
+    inputs += ['-i', f]
+    ms = int(round(st * 1000))
     filt.append(f'[{i}]aresample=48000,adelay={ms}|{ms},apad[v{i}]')
 nv = len(voice)
-filt.append(''.join(f'[v{i}]' for i in range(nv)) + f'amix=inputs={nv}:normalize=0:duration=longest,atrim=0:{TOTAL:.3f},asplit[vo][sc]')
+filt.append(''.join(f'[v{i}]' for i in range(nv)) + f'amix=inputs={nv}:normalize=0:duration=longest,atrim=0:{TOTAL:.3f}[vo]')
 has_music = os.path.exists('music.mp3') and os.path.getsize('music.mp3') > 100000
 if has_music:
     inputs += ['-i', 'music.mp3']
     md = probe('music.mp3'); tempo = max(0.5, min(1.0, md / TOTAL))
-    filt.append(f'[{nv}]aresample=48000,atempo={tempo:.4f},atrim=0:{TOTAL:.3f},apad,atrim=0:{TOTAL:.3f},volume=0.33,afade=t=in:d=1.5,afade=t=out:st={TOTAL - 4:.3f}:d=4[mu]')
-    filt.append('[mu][sc]sidechaincompress=threshold=0.03:ratio=6:attack=40:release=600[duck]')
-    filt.append('[vo][duck]amix=inputs=2:normalize=0[mix]')
+    # smooth 1 s ramps up to 0.5 during cards, 0.2 under narration
+    ramp = '+'.join(f'max(0,min(1,min((t-{a - 0.2:.2f}),({b + 0.2:.2f}-t))))' for _, a, b in cards)
+    filt.append(f"[{nv}]aresample=48000,atempo={tempo:.4f},atrim=0:{TOTAL:.3f},apad,atrim=0:{TOTAL:.3f},"
+                f"volume='0.2+0.3*min(1,{ramp})':eval=frame,afade=t=in:d=1.5,afade=t=out:st={TOTAL - 4:.3f}:d=4[mu]")
+    filt.append('[vo][mu]amix=inputs=2:normalize=0[mix]')
 else:
-    filt.append('[sc]anullsink'); filt.append('[vo]anull[mix]')
+    filt.append('[vo]anull[mix]')
 filt.append('[mix]loudnorm=I=-14:TP=-1.5:LRA=11[out]')
 run(['ffmpeg', '-y', '-loglevel', 'error', *inputs, '-filter_complex', ';'.join(filt), '-map', '[out]', '-c:a', 'aac', '-b:a', '192k', '-ar', '48000', 'audio.m4a'])
 
