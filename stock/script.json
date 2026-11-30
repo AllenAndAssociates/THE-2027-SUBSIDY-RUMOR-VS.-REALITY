@@ -1,0 +1,22 @@
+{
+  "title": "The 2027 Subsidy Rumor vs. Reality",
+  "voice": "nPczCjzI2devNBz1zQrb",
+  "beats": [
+    {"id": "c1a", "chapter": "Chapter 1: The Rumor", "text": "Seven days. That's all you have left. Medicare open enrollment ends December seventh.", "query": "clock ticking close up", "lower": "Medicare Open Enrollment ends Dec 7, 2026"},
+    {"id": "c1b", "text": "And this fall, a rumor spread faster than the facts. The government, people said, is ending the subsidy that helps seniors pay for their prescriptions.", "query": "senior woman looking at smartphone", "lower": "\"Extra Help is ending in 2027!\""},
+    {"id": "c1c", "text": "Some people panicked. Some switched plans. And some did nothing at all, because they weren't sure who to believe.", "query": "worried elderly man reading letter kitchen table"},
+    {"id": "c1d", "text": "But here's the thing. Something really is ending on December thirty-first. It's just not what the posts are saying.", "query": "calendar pages december"},
+    {"id": "c2a", "chapter": "Chapter 2: The Reality", "text": "Let's start with the rumor. Extra Help, Medicare's low-income subsidy for prescriptions, is not ending in 2027.", "query": "pharmacist handing prescription to senior", "lower": "FACT: Extra Help continues in 2027"},
+    {"id": "c2b", "text": "What is ending is a temporary program called the Part D Premium Stabilization Demonstration. For two years, it quietly held down premiums on stand-alone drug plans.", "query": "pills medication bottles close up", "lower": "Ending Dec 31, 2026: Part D Premium Stabilization Demonstration"},
+    {"id": "c2c", "text": "Without it, insurers set their 2027 drug plan prices with no cushion underneath. Government projections say the average premium barely moves. An independent analysis from KFF says it could jump by half.", "query": "senior couple paying bills calculator", "lower": "Avg. stand-alone Part D premium: CMS ~$36/mo · KFF est. ~$51/mo"},
+    {"id": "c2d", "text": "So the rumor was wrong. But the risk to your wallet is real.", "query": "elderly woman wallet money"},
+    {"id": "c3a", "chapter": "Chapter 3: The 2027 Price Tag", "text": "Here's what 2027 actually costs. The standard Part B premium rises to two hundred nine dollars and forty cents a month, and the deductible to two hundred ninety-two dollars.", "query": "doctor office senior patient", "lower": "Part B: $209.40/mo · deductible $292"},
+    {"id": "c3b", "text": "For prescriptions, the deductible can reach seven hundred dollars. The good news: your out-of-pocket drug costs are capped at twenty-four hundred dollars for the year. But premiums don't count toward that cap.", "query": "pharmacy shelves medicine", "lower": "Part D: deductible up to $700 · out-of-pocket cap $2,400"},
+    {"id": "c3c", "text": "Meanwhile, Medicare Advantage insurers are pulling out of hundreds of counties. In some places, every standard plan is gone. And the extras are shrinking, with fewer plans offering the full package of dental, vision, hearing, and over-the-counter benefits.", "query": "small town main street aerial", "lower": "Plans with all four extras: 59.5% (2026) → 52.7% (2027)"},
+    {"id": "c3d", "text": "If you're on autopilot, your plan may have already changed underneath you.", "query": "elderly man driving car"},
+    {"id": "c4a", "chapter": "Chapter 4: Seven Days Left", "text": "You still have time. Here's what to do before December seventh.", "query": "senior woman writing notes"},
+    {"id": "c4b", "text": "First, read your Annual Notice of Change. Second, check every prescription on your plan's 2027 drug list. Third, make sure your doctors and pharmacy are still in network.", "query": "senior couple reviewing documents laptop", "lower": "1. Annual Notice of Change · 2. 2027 drug list · 3. Doctors & pharmacy"},
+    {"id": "c4c", "text": "Fourth, compare the total cost, not just the premium. And fifth, find out if you qualify for Extra Help.", "query": "grandmother granddaughter laptop", "lower": "4. Compare total cost · 5. Check Extra Help"},
+    {"id": "c4d", "text": "Whatever you choose takes effect January first. Don't let a rumor make your decision. Get the facts, and get help, before the window closes.", "query": "happy senior couple walking park sunset", "lower": "Call before December 7"}
+  ]
+}
