@@ -1,2 +1,2 @@
 .hyperframes/
-assets/audio/*.wav
+**/assets/audio/*.wav
