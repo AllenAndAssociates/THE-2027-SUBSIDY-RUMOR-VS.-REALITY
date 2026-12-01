@@ -399,7 +399,7 @@ def build(n):
         s.card(40, 70, 1044, 220, "w:no", sfx="pop")
         s.badge("close", 80, 110, 140, "w:no", bg=PINK, sfx="stamp")
         s.txt("Part D ends in 2027", 270, 150, "w:no", size=60, w=760)
-        s.add('<div id="@ID" class="e" style="left:270px;top:205px;width:640px;height:10px;background:%s;border-radius:5px"></div>' % PINK, "w:no", "growx", 0.4)
+        s.add('<div id="@ID" class="e" data-layout-allow-occlusion style="left:270px;top:181px;width:560px;height:10px;background:%s;border-radius:5px"></div>' % PINK, "w:no", "growx", 0.4)
         s.card(40, 330, 1044, 220, "w:not", sfx="pop2")
         s.badge("check", 80, 370, 140, "w:not", bg=TEAL, sfx="ding")
         s.txt("Part D continues", 270, 410, "w:not", size=60, w=760)
@@ -414,7 +414,7 @@ def build(n):
         s.badge("building", 520, 560, 150, "w:insurance", bg=PURP)
         i = s.badge("dollar", 720, 560, 150, "w:losing", bg=YEL, fg=INK)
         s.js.append("tl.to('#%s',{y:140,opacity:0.25,duration:1.2,ease:'power1.in'},%.3f);" % (i, s.T("w:losing") + 0.3))
-        s.txt("…to losing money?", 700, 700, "w:losing", size=44, w=420)
+        s.txt("…to losing money?", 600, 700, "w:losing", size=44, w=420)
     elif n == 11:  # two locked things
         s.chip("Locked in by federal law", 60, 40, 0.3, size=48)
         s.card(40, 160, 500, 600, 0.4)
@@ -428,12 +428,12 @@ def build(n):
         s.ttl("Deductible", 614, 590, "w:touch", size=42, w=440, align="center", color=INK)
     elif n == 12:  # $2,400 count-up
         s.chip("2027 maximum annual out-of-pocket cap", 60, 60, 0.25, size=46)
-        i = s.stat("$0", 30, 190, 0.6, size=330, color="#fff", w=1064, align="center", sfx="pop")
+        i = s.stat("$0", 30, 210, 0.6, size=270, color="#fff", w=1064, align="center", sfx="pop")
         t0, t1 = 0.7, max(s.T("w:twenty") + 0.15, 3.0)
         s.js.append("{ const o = { v: 0 }; tl.to(o, { v: 2400, duration: %.3f, ease: 'power2.out', onUpdate: () => { document.getElementById('%s').textContent = '$' + Math.round(o.v).toLocaleString('en-US'); } }, %.3f); }" % (t1 - t0, i, t0))
         s.txt("on covered prescriptions · set by law", 60, 600, "w:covered", size=52, w=1004, align="center")
     elif n == 13:  # deductible inside the cap
-        s.chip("Standard maximum deductible: regulated by law", 60, 40, 0.25, size=44)
+        s.chip("Standard maximum deductible: regulated by law", 60, 40, 0.25, size=44, w=960)
         s.add('<div id="@ID" class="e" style="left:60px;top:230px;width:1004px;height:80px;background:rgba(255,255,255,.28);border-radius:40px"></div>', 0.4, "fade")
         s.add('<div id="@ID" class="e" style="left:60px;top:230px;width:230px;height:80px;background:%s;border-radius:40px 0 0 40px"></div>' % PINK, "w:deductible", "growx", 0.5)
         s.add('<div id="@ID" class="e" style="left:290px;top:230px;width:774px;height:80px;background:%s;border-radius:0 40px 40px 0"></div>' % TEAL, "w:Once", "growx", 1.4)

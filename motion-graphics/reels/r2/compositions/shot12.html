@@ -1,0 +1,33 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; font-family: 'Inter', sans-serif; color: #1B1F4B; }
+    .e { position: absolute; }
+    .bgf { position: absolute; inset: 0; }
+    .pg { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; }
+    .st { position: absolute; width: 1124px; height: 890px; }
+
+  </style>
+  <div id="root" data-composition-id="shot12" data-width="1080" data-height="1920">
+    <div id="s12-bg" class="bgf" style="background:#4A8F1F"></div>
+    <div id="s12-pg" class="pg" style="width:1080px;height:1920px"></div>
+    <div id="s12-stw" style="position:absolute;left:0;top:400px;width:1124px;height:890px;transform:scale(0.96);transform-origin:0 0">
+      <div id="s12-st" class="st" style="left:0;top:0">
+      <div id="s12e1" class="e" style="left:60px;top:60px;white-space:nowrap;background:#F6E4A6;color:#0B1F3A;font-size:46px;font-weight:700;border-radius:8px;padding:8px 18px;line-height:1.15">2027 maximum annual out-of-pocket cap</div>
+      <div id="s12e2" class="e" style="left:30px;top:210px;font-family:'Montserrat',sans-serif;font-weight:900;line-height:1.02;font-size:270px;color:#fff;text-align:center;width:1064px;">$0</div>
+      <div id="s12e3" class="e" style="left:60px;top:600px;font-size:52px;color:#fff;font-weight:700;text-align:center;line-height:1.2;width:1004px;">on covered prescriptions · set by law</div>
+      </div>
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo('#s12-bg', { opacity: 0 }, { opacity: 1, duration: 0.2, ease: 'power2.out' }, 0);
+    tl.fromTo('#s12-st', { scale: 1 }, { scale: 1.03, duration: 8.120, ease: 'none' }, 0);
+    
+    tl.fromTo('#s12e1',{clipPath:'inset(0 100% 0 0)'},{clipPath:'inset(0 0% 0 0)',duration:0.28,ease:'power2.out'},0.250);
+    tl.fromTo('#s12e2',{opacity:0,scale:.3},{opacity:1,scale:1,duration:0.5,ease:'back.out(2)'},0.600);
+    { const o = { v: 0 }; tl.to(o, { v: 2400, duration: 5.910, ease: 'power2.out', onUpdate: () => { document.getElementById('s12e2').textContent = '$' + Math.round(o.v).toLocaleString('en-US'); } }, 0.700); }
+    tl.fromTo('#s12e3',{opacity:0,rotation:0},{opacity:1,rotation:0,duration:0.45,ease:'power2.out'},3.440);
+    tl.to(['#s12-st', '#s12-pg'], { opacity: 0, duration: 0.2, ease: 'power2.in' }, 7.880);
+    window.__timelines['shot12'] = tl;
+  </script>
+</template>

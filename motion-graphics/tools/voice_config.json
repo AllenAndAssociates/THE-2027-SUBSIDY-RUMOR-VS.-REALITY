@@ -1,0 +1,7 @@
+{
+  "voice_name": "Arric Allen",
+  "voice_id": "3glBps71Sq7dUQi9biZa",
+  "model_id": "eleven_v4",
+  "voice_settings": { "stability": 0.5, "similarity_boost": 0.85, "style": 0.2, "use_speaker_boost": true },
+  "note": "Default for ALL voice-overs generated for Allen & Associates videos: the cloned voice with Eleven v4 (not v4 Turbo, not v3 / multilingual v2)."
+}

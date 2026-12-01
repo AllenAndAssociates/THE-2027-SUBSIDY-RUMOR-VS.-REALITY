@@ -1,0 +1,44 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; font-family: 'Inter', sans-serif; color: #1B1F4B; }
+    .e { position: absolute; }
+    .bgf { position: absolute; inset: 0; }
+    .pg { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; }
+    .st { position: absolute; width: 1124px; height: 890px; }
+
+  </style>
+  <div id="root" data-composition-id="shot13" data-width="1080" data-height="1920">
+    <div id="s13-bg" class="bgf" style="background:#0484C5"></div>
+    <div id="s13-pg" class="pg" style="width:1080px;height:1920px"><div id="s13-ring" class="e" style="left:770px;top:120px;width:270px;height:270px;border-radius:50%;background:#0a0a0a;border:10px solid #D4AF37;box-shadow:0 16px 40px rgba(0,0,0,.5),0 2px 8px rgba(0,0,0,.35)"></div></div>
+    <div id="s13-stw" style="position:absolute;left:0;top:400px;width:1124px;height:890px;transform:scale(0.96);transform-origin:0 0">
+      <div id="s13-st" class="st" style="left:0;top:0">
+      <div id="s13e1" class="e" style="left:60px;top:40px;width:960px;background:#F6E4A6;color:#0B1F3A;font-size:44px;font-weight:700;border-radius:8px;padding:8px 18px;line-height:1.15">Standard maximum deductible: regulated by law</div>
+      <div id="s13e2" class="e" style="left:60px;top:230px;width:1004px;height:80px;background:rgba(255,255,255,.28);border-radius:40px"></div>
+      <div id="s13e3" class="e" style="left:60px;top:230px;width:230px;height:80px;background:#D4AF37;border-radius:40px 0 0 40px"></div>
+      <div id="s13e4" class="e" style="left:290px;top:230px;width:774px;height:80px;background:#4F9B22;border-radius:0 40px 40px 0"></div>
+      <div id="s13e5" class="e" style="left:60px;top:330px;font-size:40px;color:#fff;font-weight:900;text-align:center;line-height:1.2;width:230px;">Deductible</div>
+      <div id="s13e6" class="e" style="left:290px;top:330px;font-size:40px;color:#fff;font-weight:900;text-align:center;line-height:1.2;width:774px;">$2,400 out-of-pocket cap</div>
+      <div id="s13e7" class="e" style="left:60px;top:400px;font-size:26px;color:#fff;font-weight:400;text-align:center;line-height:1.2;width:1004px;">Illustration, not to scale</div>
+      <div id="s13e8" class="e" style="left:60px;top:470px;font-family:'Montserrat',sans-serif;font-weight:900;line-height:1.02;font-size:330px;color:#fff;text-align:left;width:480px;">$0</div>
+      <div id="s13e9" class="e" style="left:560px;top:640px;font-size:72px;color:#fff;font-weight:900;text-align:left;line-height:1.2;width:520px;">you pay</div>
+      </div>
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo('#s13-bg', { opacity: 0 }, { opacity: 1, duration: 0.2, ease: 'power2.out' }, 0);
+    tl.fromTo('#s13-st', { scale: 1 }, { scale: 1.03, duration: 8.440, ease: 'none' }, 0);
+    tl.fromTo('#s13-ring', { opacity: 0, scale: 0.4 }, { opacity: 1, scale: 1, duration: 0.45, ease: 'back.out(1.8)' }, 0.2);
+    tl.fromTo('#s13e1',{clipPath:'inset(0 100% 0 0)'},{clipPath:'inset(0 0% 0 0)',duration:0.28,ease:'power2.out'},0.250);
+    tl.fromTo('#s13e2',{opacity:0,rotation:0},{opacity:1,rotation:0,duration:0.5,ease:'power2.out'},0.400);
+    tl.fromTo('#s13e3',{scaleX:0,transformOrigin:'0% 50%'},{scaleX:1,duration:0.5,ease:'power2.out'},1.240);
+    tl.fromTo('#s13e4',{scaleX:0,transformOrigin:'0% 50%'},{scaleX:1,duration:1.4,ease:'power2.out'},4.040);
+    tl.fromTo('#s13e5',{opacity:0,rotation:0},{opacity:1,rotation:0,duration:0.45,ease:'power2.out'},1.240);
+    tl.fromTo('#s13e6',{opacity:0,rotation:0},{opacity:1,rotation:0,duration:0.45,ease:'power2.out'},4.040);
+    tl.fromTo('#s13e7',{opacity:0,rotation:0},{opacity:1,rotation:0,duration:0.45,ease:'power2.out'},4.040);
+    tl.fromTo('#s13e8',{opacity:0,scale:.3},{opacity:1,scale:1,duration:0.5,ease:'back.out(2)'},7.580);
+    tl.fromTo('#s13e9',{opacity:0,rotation:0},{opacity:1,rotation:0,duration:0.45,ease:'power2.out'},7.240);
+    tl.to(['#s13-st', '#s13-pg'], { opacity: 0, duration: 0.2, ease: 'power2.in' }, 8.200);
+    window.__timelines['shot13'] = tl;
+  </script>
+</template>

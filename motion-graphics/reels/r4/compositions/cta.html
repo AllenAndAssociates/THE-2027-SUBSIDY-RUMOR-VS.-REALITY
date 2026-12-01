@@ -1,0 +1,49 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; font-family: 'Inter', sans-serif; color: #fff; background: linear-gradient(170deg, #12305A 0%, #0B1F3A 55%, #08172E 100%); }
+    .e { position: absolute; }
+    #glow { left: -200px; top: 300px; width: 1480px; height: 900px; background: radial-gradient(ellipse 50% 50% at 50% 50%, rgba(212,175,55,.20), rgba(212,175,55,0) 70%); }
+    #plate { left: 90px; top: 250px; width: 900px; height: 300px; border-radius: 30px; background: #fff; border: 4px solid #D4AF37; box-shadow: 0 20px 50px rgba(0,0,0,.4); }
+    #logo { left: 120px; top: 262px; width: 840px; height: 276px; object-fit: contain; }
+    .h { font-family: 'Montserrat', sans-serif; font-weight: 900; text-transform: uppercase; line-height: 1.0; letter-spacing: -0.01em; white-space: nowrap; text-align: center; width: 1080px; left: 0; }
+    #h1 { top: 640px; font-size: 118px; color: #fff; }
+    #h2 { top: 770px; font-size: 118px; color: #D4AF37; }
+    #sub { top: 925px; left: 0; width: 1080px; text-align: center; font-size: 42px; font-weight: 700; color: #C9D3E3; }
+    #btn { left: 130px; top: 1030px; width: 820px; height: 160px; border-radius: 80px; background: linear-gradient(100deg, #F4D97F, #D4AF37 60%, #C29B2C); box-shadow: 0 18px 44px rgba(0,0,0,.45); }
+    #btntxt { left: 130px; top: 1030px; width: 820px; height: 160px; line-height: 160px; text-align: center; font-family: 'Montserrat', sans-serif; font-weight: 900; font-size: 70px; color: #0B1F3A; letter-spacing: .01em; }
+    #panel { left: 90px; top: 1290px; width: 900px; height: 200px; border-radius: 28px; background: rgba(255,255,255,.07); border: 2px solid rgba(212,175,55,.6); }
+    #pico { left: 124px; top: 1328px; width: 124px; height: 124px; border-radius: 50%; background: linear-gradient(135deg, #F1D27A, #D4AF37); }
+    #plabel { left: 280px; top: 1316px; font-size: 32px; font-weight: 900; letter-spacing: .12em; color: #F1D27A; white-space: nowrap; }
+    #pnum { left: 276px; top: 1356px; font-family: 'Montserrat', sans-serif; font-weight: 900; font-size: 92px; letter-spacing: -0.02em; white-space: nowrap; }
+    #url { top: 1530px; left: 0; width: 1080px; text-align: center; font-size: 54px; font-weight: 900; letter-spacing: -0.01em; }
+  </style>
+  <div id="root" data-composition-id="cta" data-width="1080" data-height="1920">
+    <div id="glow" class="e" data-layout-allow-overflow></div>
+    <div id="plate" class="e"></div>
+    <img id="logo" class="e" src="assets/logo.jpg" alt="Allen &amp; Associates Insurance Agency" />
+    <div id="h1" class="e h">Watch the</div>
+    <div id="h2" class="e h">full video</div>
+    <div id="sub" class="e">The complete 2027 Part D breakdown · 4 min</div>
+    <div id="btn" class="e"></div>
+    <div id="btntxt" class="e">LINK IN BIO &#8593;</div>
+    <div id="panel" class="e"></div>
+    <div id="pico" class="e"><svg viewBox="0 0 24 24" style="position:absolute;left:30px;top:30px;width:64px;height:64px"><path fill="#0B1F3A" d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.6 21 3 13.4 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1z"/></svg></div>
+    <div id="plabel" class="e">FREE 2027 PART D REVIEW</div>
+    <div id="pnum" class="e">800-324-9986</div>
+    <div id="url" class="e">allenandassociates.agency</div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo('#plate', { opacity: 0, y: 40, scale: 0.94 }, { opacity: 1, y: 0, scale: 1, duration: 0.5, ease: 'back.out(1.5)' }, 0.1);
+    tl.fromTo('#logo', { opacity: 0 }, { opacity: 1, duration: 0.4 }, 0.25);
+    tl.fromTo('#h1', { opacity: 0, y: 40 }, { opacity: 1, y: 0, duration: 0.45, ease: 'power3.out' }, 0.45);
+    tl.fromTo('#h2', { opacity: 0, y: 40 }, { opacity: 1, y: 0, duration: 0.45, ease: 'power3.out' }, 0.6);
+    tl.fromTo('#sub', { opacity: 0 }, { opacity: 1, duration: 0.4 }, 0.9);
+    tl.fromTo(['#btn', '#btntxt'], { opacity: 0, scale: 0.7 }, { opacity: 1, scale: 1, duration: 0.5, ease: 'back.out(2)' }, 5.720);
+    tl.to(['#btn', '#btntxt'], { scale: 1.05, duration: 0.45, yoyo: true, repeat: 3, ease: 'sine.inOut' }, 6.320);
+    tl.fromTo(['#panel', '#pico', '#plabel', '#pnum'], { opacity: 0, y: 40 }, { opacity: 1, y: 0, duration: 0.5, ease: 'power3.out', stagger: 0.06 }, 7.240);
+    tl.fromTo('#url', { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.45, ease: 'power2.out' }, 8.140);
+    tl.to('#panel', { boxShadow: '0 0 50px 6px rgba(212,175,55,.55)', duration: 0.4, yoyo: true, repeat: 1, ease: 'sine.inOut' }, 8.840);
+    window.__timelines['cta'] = tl;
+  </script>
+</template>
